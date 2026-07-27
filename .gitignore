@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Model Weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Dataset folders
+dataset_raw/
+dataset_for_colab/
+*.tar.gz
+*.zip
+
+# Virtual Environments
+venv/
+env/
+.env
